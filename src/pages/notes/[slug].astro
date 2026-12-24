@@ -20,11 +20,14 @@ const fmt = (d: Date) =>
 
 const canonical = new URL(`/notes/${note.id}/`, Astro.site).href;
 
+const image = note.data.image ?? `/og/${note.id}.png`;
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: note.data.title,
   description: note.data.standfirst,
+  image: new URL(image, Astro.site).href,
   datePublished: note.data.date.toISOString(),
   url: canonical,
   mainEntityOfPage: canonical,
@@ -42,6 +45,7 @@ const jsonLd = {
   title={`${note.data.title} — Ahmad Ilham`}
   description={note.data.standfirst}
   type="article"
+  image={image}
   publishedTime={note.data.date.toISOString()}
   jsonLd={jsonLd}
 >

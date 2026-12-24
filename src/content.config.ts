@@ -15,6 +15,9 @@ const notes = defineCollection({
     // Pulls the note into the featured card on the home page. At most one
     // should set this; the home page falls back to the newest note.
     featured: z.boolean().default(false),
+    // Optional hand-made social preview (1200x627, in public/). Without it the
+    // build generates one from the title and topic.
+    image: z.string().startsWith('/').optional(),
     draft: z.boolean().default(false),
   }),
 });

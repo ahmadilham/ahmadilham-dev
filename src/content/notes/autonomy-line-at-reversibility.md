@@ -3,6 +3,7 @@ title: "Draw the autonomy line at what's reversible, not at what's risky"
 standfirst: "Risk is a judgment call, so it gets re-made badly or skipped entirely. Reversibility is a property of the action itself — and it gives the same answer every time."
 date: 2026-08-13
 topic: "Delegation"
+image: "/og-custom/autonomy-line-at-reversibility.png"
 draft: false
 ---
 
